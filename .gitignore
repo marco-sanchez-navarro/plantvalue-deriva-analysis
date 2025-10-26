@@ -1,0 +1,36 @@
+# Datasets grandes (CSV no incluir en repo)
+datasets/*.csv
+datasets/*.xlsx
+
+# Mantener script generación
+!datasets/generar_datos_sinteticos.py
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# Entornos virtuales
+venv/
+ENV/
+env/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos temporales
+*.log
+*.tmp
